@@ -3,7 +3,7 @@
 A Claude skill for writing and revising medical and biomedical manuscripts of any type (original research, systematic review, meta-analysis, narrative or evidence-based clinical review, case report, brief report), from title to response to reviewers.
 
 **Author:** Alexandre Campos Moraes Amato (ORCID [0000-0003-4008-4029](https://orcid.org/0000-0003-4008-4029))
-**Version:** 1.12.1 (see [`CHANGELOG.md`](CHANGELOG.md))
+**Version:** 1.13.0 (see [`CHANGELOG.md`](CHANGELOG.md))
 **License:** CC BY 4.0 ([`LICENSE`](LICENSE))
 
 ## Installation
@@ -87,7 +87,7 @@ All released under CC BY 4.0.
 
 ## Reference files
 
-The skill comprises 34 reference files: section guides (title, abstract, introduction, methods, results, discussion), article types (case report, systematic review, narrative review), standards (reporting guidelines, study types, statistical reporting, ethics), presentation (conventions, citation styles, figures and tables, diagrams, statistical figures, the build kit), and process (writing process, flow, self-reading, pre-submission review, responses to reviewers, cover letter, journal selection, non-native authors, glossary), plus a bank of fictional worked examples for abstracts, introductions, methods, results and discussions. `SKILL.md` ends with the full map ("Where to Look").
+The skill comprises 35 reference files: section guides (title, abstract, introduction, methods, results, discussion), article types (case report, systematic review, narrative review), standards (reporting guidelines, study types, statistical reporting, ethics), presentation (conventions, citation styles, figures and tables, diagrams, statistical figures, the build kit), and process (writing process, flow, self-reading, pre-submission review, external AI reviewers, responses to reviewers, cover letter, journal selection, non-native authors, glossary), plus a bank of fictional worked examples for abstracts, introductions, methods, results and discussions. `SKILL.md` ends with the full map ("Where to Look").
 
 ## Manuscript starter templates
 
@@ -117,6 +117,16 @@ Each template contains the standard section structure, placeholder text, and inl
 
 Python standard library only, plus pandoc ≥ 3.1 (LibreOffice and poppler for the preview). 57 tests, offline: `cd templates/build-kit && python3 -m unittest discover -s scripts/tests`. Workflow and agent rules: [`references/docx-build.md`](references/docx-build.md); commands: [`templates/build-kit/README.md`](templates/build-kit/README.md).
 
+## External AI reviewers (read-only)
+
+[`scripts/external-review.sh`](scripts/external-review.sh) asks other AI agents for an independent pre-submission review: **OpenAI Codex CLI** (`codex`), **Google Antigravity CLI** (`agy`) and **Kimi Code CLI** (`kimi`), whichever are installed and logged in. They act as external peer reviewers with read-only access:
+
+- each runs in its own read-only mode (Codex `-s read-only`; Antigravity with deny rules for commands, writes, browser and MCP; Kimi with [`agents/kimi-reviewer.md`](agents/kimi-reviewer.md), a profile limited to Read, Grep and Glob, since plain `kimi -p` can write files);
+- each sees only a write-protected copy of the files given, in a temporary folder, never the project;
+- the originals and copies are hashed before and after, and a reviewer that changed its copy is marked `TAMPERED`.
+
+Nothing is sent without `--confirm-sharing`, because the text goes to the providers' servers: the agent asks the authors first and checks for identifiable patient data. The reviews come back as input, not verdicts: the agent checks every point against the manuscript and delivers a consolidated table with a verdict and status per point. Procedure: [`references/external-review.md`](references/external-review.md); prompt: [`templates/external-review-prompt.md`](templates/external-review-prompt.md). Needs a shell, so not available on claude.ai.
+
 ## Quick reference files
 
 - [`references/glossary.md`](references/glossary.md): ~90 statistical, methodological, and reporting terms with short definitions.
@@ -131,7 +141,7 @@ Python standard library only, plus pandoc ≥ 3.1 (LibreOffice and poppler for t
 
 ## Behaviour evals
 
-[`evals/`](evals/) holds eight prepared cases, in the skill-creator format, for checking whether an agent using the skill follows its rules (scope of a point edit, unsupported citations, non-significant results, few-study meta-analysis, missing ethics information, translation, raw data, unknown journal). They have not been run yet; `evals/README.md` gives a reproducible procedure (setup, paired runs with and without the skill, blind grading, summary). The kit's unit tests check the code; these would check the behaviour.
+[`evals/`](evals/) holds nine prepared cases, in the skill-creator format, for checking whether an agent using the skill follows its rules (scope of a point edit, unsupported citations, non-significant results, few-study meta-analysis, missing ethics information, translation, raw data, unknown journal, external AI reviewers). They have not been run yet; `evals/README.md` gives a reproducible procedure (setup, paired runs with and without the skill, blind grading, summary). The kit's unit tests check the code; these would check the behaviour.
 
 ## Versioning and license
 
@@ -316,7 +326,7 @@ The skill synthesizes guidance from peer-reviewed methodological papers, officia
 
 If you use this skill in producing a manuscript, please consider citing it:
 
-> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.12.1. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
+> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.13.0. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
 
 ## Updates and contributions
 
