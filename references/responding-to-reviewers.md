@@ -523,3 +523,5 @@ Do not rush. A response that arrives in 5 days but is incomplete looks worse tha
 - Efron N. Ensure your paper gets published: ten tips for responding effectively to reviewer comments. Clin Exp Optom. 2025. doi:10.1080/08164622.2025.2589401.
 - Cushman M. How I respond to peer reviewer comments. Res Pract Thromb Haemost. 2023;7(4):100166. doi:10.1016/j.rpth.2023.100166.
 - Hidouri S, Kamoun H, Salah S, Jellad A, Ben Saad H. Key Guidelines for Responding to Reviewers. F1000Res. 2024;13:921.
+
+Before sending the revision, external AI reviewers can check whether the revised manuscript and the response letter answer each comment (`references/external-review.md`, with the authors' consent).

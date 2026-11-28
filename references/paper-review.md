@@ -123,6 +123,7 @@ Answer each item before submission in a separate audit document (never appended 
 3. **Reporting-standard checklists** (CONSORT, STROBE, PRISMA, STARD) that reviewers will compare against: `references/reporting-standards.md`.
 4. **Sentence- and word-level common pitfalls** that frequently trigger "writing clarity" rejection: `references/scientific-writing-principles.md`.
 5. **Section-specific quality checklists** integrated at the end of each section guide: `references/abstract.md`, `references/introduction.md`, `references/method.md`, `references/results.md`, `references/discussion.md`.
+6. **Independent reviews by other AI agents** (Codex, Antigravity, Kimi), read-only, after this checklist and with the authors' consent: `references/external-review.md`.
 
 ## Adversarial Writing Workflow
 

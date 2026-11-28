@@ -4,7 +4,7 @@ description: Write, revise and translate medical manuscripts (RCTs, observationa
 license: CC-BY-4.0
 metadata:
   author: Alexandre Campos Moraes Amato
-  version: 1.12.1
+  version: 1.13.0
 ---
 # Medical Manuscript Writing
 
@@ -54,7 +54,7 @@ No journal, deadline or preference overrides these.
 2. The clinical question (PICO/PECO) and the single take-home message.
 3. Rewrite with the section guide, one message per paragraph (`paragraph-flow.md`).
 4. Check each claim against its evidence (Integrity Rule 2) and the cross-section consistency checks (`paper-review.md`).
-5. Submission preparation only: the adversarial review in `paper-review.md`, then the Stopping Rule.
+5. Submission preparation only: the adversarial review in `paper-review.md`; then offer external AI reviewers (Codex, Antigravity, Kimi; read-only, only with the user's consent to send the text to their providers; `external-review.md`), check each of their points against the manuscript yourself, and apply the Stopping Rule.
 
 ## Stopping Rule
 
@@ -88,6 +88,7 @@ Files are in `references/` unless another path is given.
 | Polishing a draft | `read-as-reader.md` → `paragraph-flow.md` → `scientific-writing-principles.md` → `common-mistakes.md` |
 | Pre-submission final pass | `paper-review.md` → `reporting-standards.md` → `ethics-and-integrity.md` |
 | Reviewer comments; revision | `responding-to-reviewers.md`; with the kit, `docx-build.md` (Revision round) |
+| Second opinion from other AIs (external reviewers) | `external-review.md` (`scripts/external-review.sh`) |
 | Source files and generated .docx; changing journal | `docx-build.md` → `templates/build-kit/README.md` → `templates/build-kit/journals/README.md` |
 | Flow diagram (CONSORT, STROBE, PRISMA, STARD) | `diagrams.md` |
 | Ready scaffold | `templates/` |
@@ -101,6 +102,6 @@ Out of scope: grant applications, posters and theses. Say so, and help only with
 - Standards: `reporting-standards.md` (all guidelines, selector); `study-types.md` (designs, PICO, causal language); `statistical-reporting.md` (estimates, CIs, missing data, noninferiority); `ethics-and-integrity.md` (what applies to which design).
 - Literature and references: `pubmed-essentials.md`; `research-apis.md` (Crossref, OpenAlex, E-utilities); `citation-styles.md` (Vancouver) and `citation-styles-detail.md` (AMA, APA, Harvard, Chicago, CSE).
 - Presentation: `manuscript-conventions.md` (citation and figure order, dashes, file format); `figures-and-tables.md`; `diagrams.md` (flows, timelines, schemas, DAG); `statistical-figures.md` (forest, KM, funnel, ROC, calibration); `docx-build.md` (build kit, revision rounds, file names).
-- Process and quality: `writing-process.md`; `paragraph-flow.md` (flow, clarity check, reverse outline); `scientific-writing-principles.md`; `non-native-authors.md`; `read-as-reader.md`; `common-mistakes.md` (five-minute audit); `paper-review.md` (the full pre-submission checklist); `responding-to-reviewers.md`; `cover-letter.md`; `journal-selection.md`; `glossary.md`.
+- Process and quality: `writing-process.md`; `paragraph-flow.md` (flow, clarity check, reverse outline); `scientific-writing-principles.md`; `non-native-authors.md`; `read-as-reader.md`; `common-mistakes.md` (five-minute audit); `paper-review.md` (the full pre-submission checklist); `external-review.md` (other AIs as read-only external reviewers); `responding-to-reviewers.md`; `cover-letter.md`; `journal-selection.md`; `glossary.md`.
 - Examples: `examples/index.md` (all sections; fictional).
-- Scaffolds: `templates/` (RCT, observational, case report, systematic review) and `templates/build-kit/`.
+- Scaffolds: `templates/` (RCT, observational, case report, systematic review), `templates/build-kit/`, and `templates/external-review-prompt.md`.

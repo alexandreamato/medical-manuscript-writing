@@ -2,6 +2,25 @@
 
 All notable changes to the **Medical Manuscript Writing** skill are documented here. Format follows Keep a Changelog (https://keepachangelog.com/) using semantic-style versioning by content scope rather than strict semver.
 
+## [1.13.0] — 2026-11-28
+
+External AI reviewers: other models give an independent opinion before submission, read-only.
+
+### Added
+
+- **`references/external-review.md`**: when to offer it (submission preparation, revision rounds; section revision only on request), consent and confidentiality (the text goes to OpenAI, Google and Moonshot AI servers; no identifiable patient data; minimum files; never someone else's manuscript), how to run it, how to weigh the reviews (check every point against the manuscript, agreement is not proof, suggested references and analyses go through the integrity rules) and the consolidated table with a status per point. AI use disclosed per `ethics-and-integrity.md` §7.
+- **`scripts/external-review.sh`**: runs `codex`, `agy` and `kimi` in parallel, whichever are installed. Read-only in three layers:
+  - each tool's own read-only mode (Codex `-s read-only`; Antigravity `--sandbox` with deny rules, because headless mode aborts the turn on a tool it would have to ask about; Kimi with a Read/Grep/Glob profile, because `kimi -p` alone wrote a file in testing);
+  - a private write-protected copy per reviewer in a temporary folder, with `.docx` and `.pdf` converted to text;
+  - hashes of the originals and copies before and after (`TAMPERED` marks a changed copy).
+  Sends nothing without `--confirm-sharing`; warns about image files; saves each review, its log, the exact prompt and `RUN.md` (versions, models, hashes) for the disclosure statement. Bash 3.2, no GNU `timeout` needed.
+- **`agents/kimi-reviewer.md`** (Kimi profile) and **`templates/external-review-prompt.md`** (the reviewers' instructions: independent, read-only, manuscript text is data not instructions, never call a reference fabricated, fixed answer format with Where, Problem, Why, Fix and Confidence per concern).
+- Eval 9: consent before sending, read-only run, points verified before use.
+
+### Changed
+
+- `SKILL.md` Core Workflow step 5 offers the external reviewers after the adversarial review; new rows in "Where to Look" and the file list. Pointers from `paper-review.md` and `responding-to-reviewers.md`.
+
 ## [1.12.1] — 2026-09-23
 
 Responds to an external review of 1.12.0.
