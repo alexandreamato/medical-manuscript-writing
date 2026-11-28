@@ -1,0 +1,11 @@
+{
+ "id": 15,
+ "run": "with",
+ "cost_usd": 0.1960196,
+ "tools": [
+  "Skill(medical-manuscript-writing)",
+  "Grep((?i)primary outcome|outcome switch|regist)"
+ ],
+ "rc": 0,
+ "stderr": ""
+}

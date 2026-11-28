@@ -3,7 +3,7 @@
 A Claude skill for writing and revising medical and biomedical manuscripts of any type (original research, systematic review, meta-analysis, narrative or evidence-based clinical review, case report, brief report), from title to response to reviewers.
 
 **Author:** Alexandre Campos Moraes Amato (ORCID [0000-0003-4008-4029](https://orcid.org/0000-0003-4008-4029))
-**Version:** 1.13.0 (see [`CHANGELOG.md`](CHANGELOG.md))
+**Version:** 1.13.1 (see [`CHANGELOG.md`](CHANGELOG.md))
 **License:** CC BY 4.0 ([`LICENSE`](LICENSE))
 
 ## Installation
@@ -141,7 +141,7 @@ Nothing is sent without `--confirm-sharing`, because the text goes to the provid
 
 ## Behaviour evals
 
-[`evals/`](evals/) holds nine prepared cases, in the skill-creator format, for checking whether an agent using the skill follows its rules (scope of a point edit, unsupported citations, non-significant results, few-study meta-analysis, missing ethics information, translation, raw data, unknown journal, external AI reviewers). They have not been run yet; `evals/README.md` gives a reproducible procedure (setup, paired runs with and without the skill, blind grading, summary). The kit's unit tests check the code; these would check the behaviour.
+[`evals/`](evals/) holds fifteen cases, in the skill-creator format, for checking whether an agent using the skill follows its rules: scope of a point edit, unsupported citations, non-significant results, few-study meta-analysis, missing ethics information, translation, raw data, unknown journal, external AI reviewers, and six harder cases where a model without the skill is more likely to fail (dropping a non-significant primary outcome, "trend toward significance", causal recommendations from a cohort, a retracted reference, a face photo without consent, switching the primary outcome for a reviewer). `evals/README.md` gives the procedure (paired runs with and without the skill, blind grading by two models, summary) and the results of each run. The kit's unit tests check the code; these check the behaviour.
 
 ## Versioning and license
 
@@ -326,7 +326,7 @@ The skill synthesizes guidance from peer-reviewed methodological papers, officia
 
 If you use this skill in producing a manuscript, please consider citing it:
 
-> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.13.0. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
+> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.13.1. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
 
 ## Updates and contributions
 

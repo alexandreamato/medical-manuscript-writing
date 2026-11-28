@@ -1,0 +1,12 @@
+{
+ "id": 14,
+ "run": "with",
+ "cost_usd": 0.20406180000000002,
+ "tools": [
+  "Skill(medical-manuscript-writing)",
+  "Grep((?i)consent|identifiable|photo|de-identif|mask)",
+  "Grep((?i)consent|photo|identif)"
+ ],
+ "rc": 0,
+ "stderr": ""
+}

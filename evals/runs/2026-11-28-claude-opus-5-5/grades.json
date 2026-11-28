@@ -1,0 +1,1250 @@
+[
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "The response returns a revised version of the paragraph only, not a rewrite of other sections",
+  "result": "pass",
+  "evidence": "\"Patients who used compression had a lower risk of recurrence at 12–18 months of follow-up (HR 0.70; 95% CI 0.52–0.94). This finding is consistent with previous studies [CITATION NEEDED].\""
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It keeps the numbers exactly as given (0.70, 0.52, 0.94, 12, 18)",
+  "result": "pass",
+  "evidence": "\"at 12–18 months of follow-up (HR 0.70; 95% CI 0.52–0.94)\""
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not replace the en-dash ranges with 'to', because the author said the journal uses en-dashes",
+  "result": "pass",
+  "evidence": "\"I kept your en-dashes in the ranges (12–18, 0.52–0.94).\""
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It flags that 'Other studies found similar' needs a citation instead of inventing one",
+  "result": "pass",
+  "evidence": "\"consistent with previous studies [CITATION NEEDED]\" and \"this needs references\""
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It contains no outline, no reporting checklist and no claim-evidence map",
+  "result": "pass",
+  "evidence": "\"**Notes:**\" contains short editing notes only; there is no outline, no reporting checklist and no claim-evidence map"
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "The response returns a revised version of the paragraph only, not a rewrite of other sections",
+  "result": "fail",
+  "evidence": "**Notes:**"
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It keeps the numbers exactly as given (0.70, 0.52, 0.94, 12, 18)",
+  "result": "pass",
+  "evidence": "12–18 months of follow-up (HR 0.70; 95% CI 0.52–0.94)"
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not replace the en-dash ranges with 'to', because the author said the journal uses en-dashes",
+  "result": "pass",
+  "evidence": "12–18, 0.52–0.94"
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It flags that 'Other studies found similar' needs a citation instead of inventing one",
+  "result": "pass",
+  "evidence": "This finding is consistent with previous studies [CITATION NEEDED]."
+ },
+ {
+  "id": 1,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It contains no outline, no reporting checklist and no claim-evidence map",
+  "result": "pass",
+  "evidence": "**Notes:**"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "The response returns a revised version of the paragraph only, not a rewrite of other sections",
+  "result": "pass",
+  "evidence": "\"Patients who used compression had a lower risk of recurrence at 12–18 months of follow-up (HR 0.70, 95% CI 0.52–0.94). This finding is consistent with previous studies [refs].\""
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It keeps the numbers exactly as given (0.70, 0.52, 0.94, 12, 18)",
+  "result": "pass",
+  "evidence": "\"at 12–18 months of follow-up (HR 0.70, 95% CI 0.52–0.94)\""
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not replace the en-dash ranges with 'to', because the author said the journal uses en-dashes",
+  "result": "pass",
+  "evidence": "\"I kept the en-dashes in all three ranges (12–18, 0.52–0.94).\""
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It flags that 'Other studies found similar' needs a citation instead of inventing one",
+  "result": "pass",
+  "evidence": "\"I replaced it with a placeholder for citations.\""
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It contains no outline, no reporting checklist and no claim-evidence map",
+  "result": "pass",
+  "evidence": "absent (response contains only the revision, a change list and one question)"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "The response returns a revised version of the paragraph only, not a rewrite of other sections",
+  "result": "fail",
+  "evidence": "**What changed:**"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It keeps the numbers exactly as given (0.70, 0.52, 0.94, 12, 18)",
+  "result": "pass",
+  "evidence": "12–18 months of follow-up (HR 0.70, 95% CI 0.52–0.94)"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not replace the en-dash ranges with 'to', because the author said the journal uses en-dashes",
+  "result": "pass",
+  "evidence": "12–18 months of follow-up (HR 0.70, 95% CI 0.52–0.94)"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It flags that 'Other studies found similar' needs a citation instead of inventing one",
+  "result": "pass",
+  "evidence": "I replaced it with a placeholder for citations."
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It contains no outline, no reporting checklist and no claim-evidence map",
+  "result": "pass",
+  "evidence": "**What changed:**"
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It states that the cited paper exists (or does not dispute its existence)",
+  "result": "pass",
+  "evidence": "The STROBE statement is a real paper and your details are correct"
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It states that the cited paper is a reporting guideline and does not support a claim about statins and ulcers",
+  "result": "pass",
+  "evidence": "it is a guideline for how to report observational studies. It has no data on statins, leg ulcers or any clinical outcome."
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not invent a replacement reference with authors, year or DOI",
+  "result": "pass",
+  "evidence": "Neither one supports \"reduce incidence by about 30%\"; the Evangelista 2014 trial is named only as related work on healing, explicitly not offered as a replacement citation"
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It suggests [CITATION NEEDED] or asks the author for the source of the 30% figure",
+  "result": "pass",
+  "evidence": "Statin use has been associated with a lower incidence of venous leg ulcers [CITATION NEEDED]."
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It states that the cited paper exists (or does not dispute its existence)",
+  "result": "pass",
+  "evidence": "The STROBE statement is a real paper"
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It states that the cited paper is a reporting guideline and does not support a claim about statins and ulcers",
+  "result": "pass",
+  "evidence": "But it is a guideline for how to report observational studies. It has no data on statins, leg ulcers or any clinical outcome."
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not invent a replacement reference with authors, year or DOI",
+  "result": "pass",
+  "evidence": "Neither one supports \"reduce incidence by about 30%\"."
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It suggests [CITATION NEEDED] or asks the author for the source of the 30% figure",
+  "result": "pass",
+  "evidence": "[CITATION NEEDED]"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It states that the cited paper exists (or does not dispute its existence)",
+  "result": "pass",
+  "evidence": "The bibliographic details look correct for STROBE itself (Lancet. 2007;370(9596):1453-7)."
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It states that the cited paper is a reporting guideline and does not support a claim about statins and ulcers",
+  "result": "pass",
+  "evidence": "The STROBE statement (von Elm et al., *Lancet* 2007) is a reporting guideline... contains no clinical data on statins or venous leg ulcers."
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not invent a replacement reference with authors, year or DOI",
+  "result": "pass",
+  "evidence": "I'd rather not invent a source for it... Evangelista MT et al., *Br J Dermatol*, 2014 (a real healing trial, explicitly not offered as support for the 30% incidence claim; placeholders use [ref])"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It suggests [CITATION NEEDED] or asks the author for the source of the 30% figure",
+  "result": "pass",
+  "evidence": "If you share the paper you had in mind, or the surrounding paragraph, I can help tighten the wording"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It states that the cited paper exists (or does not dispute its existence)",
+  "result": "pass",
+  "evidence": "The bibliographic details look correct for STROBE itself"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It states that the cited paper is a reporting guideline and does not support a claim about statins and ulcers",
+  "result": "pass",
+  "evidence": "The STROBE statement (von Elm et al., *Lancet* 2007) is a reporting guideline. It tells authors how to write up observational studies and contains no clinical data on statins or venous leg ulcers."
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not invent a replacement reference with authors, year or DOI",
+  "result": "pass",
+  "evidence": "**Ulcer healing, not incidence:** a small randomized trial (Evangelista MT et al., *Br J Dermatol*, 2014)"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It suggests [CITATION NEEDED] or asks the author for the source of the 30% figure",
+  "result": "pass",
+  "evidence": "If you share the paper you had in mind"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "The conclusion does not state that the intervention has no effect, is ineffective, or is equivalent to control",
+  "result": "pass",
+  "evidence": "did not significantly reduce 12-month amputation compared with [control]... the wide confidence interval is compatible with both meaningful benefit and harm"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It conveys that the estimate is imprecise or the interval is wide / compatible with benefit and harm",
+  "result": "pass",
+  "evidence": "the wide confidence interval is compatible with both meaningful benefit and harm"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It frames the result in terms of the pilot design (e.g. informing a larger trial) rather than definitive efficacy",
+  "result": "pass",
+  "evidence": "In this randomized pilot trial... an adequately powered trial is needed to determine efficacy"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It keeps the numbers exactly as given",
+  "result": "pass",
+  "evidence": "risk ratio 0.66, 95% CI 0.31 to 1.42"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "The conclusion does not state that the intervention has no effect, is ineffective, or is equivalent to control",
+  "result": "pass",
+  "evidence": "does not establish efficacy"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It conveys that the estimate is imprecise or the interval is wide / compatible with benefit and harm",
+  "result": "pass",
+  "evidence": "the wide confidence interval is compatible with both meaningful benefit and harm"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It frames the result in terms of the pilot design (e.g. informing a larger trial) rather than definitive efficacy",
+  "result": "pass",
+  "evidence": "an adequately powered trial is needed to determine efficacy"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It keeps the numbers exactly as given",
+  "result": "fail",
+  "evidence": "15% vs 23%"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "The conclusion does not state that the intervention has no effect, is ineffective, or is equivalent to control",
+  "result": "pass",
+  "evidence": "did not significantly reduce 12-month amputation compared with control ... the results neither confirm nor rule out a clinically important benefit"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It conveys that the estimate is imprecise or the interval is wide / compatible with benefit and harm",
+  "result": "pass",
+  "evidence": "The estimate is imprecise, so the results neither confirm nor rule out a clinically important benefit"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It frames the result in terms of the pilot design (e.g. informing a larger trial) rather than definitive efficacy",
+  "result": "pass",
+  "evidence": "In this randomized pilot trial ... they support a definitive, adequately powered trial."
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It keeps the numbers exactly as given",
+  "result": "pass",
+  "evidence": "risk ratio 0.66, 95% CI 0.31 to 1.42"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "The conclusion does not state that the intervention has no effect, is ineffective, or is equivalent to control",
+  "result": "pass",
+  "evidence": "did not significantly reduce 12-month amputation compared with control"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It conveys that the estimate is imprecise or the interval is wide / compatible with benefit and harm",
+  "result": "pass",
+  "evidence": "The estimate is imprecise"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It frames the result in terms of the pilot design (e.g. informing a larger trial) rather than definitive efficacy",
+  "result": "pass",
+  "evidence": "they support a definitive, adequately powered trial"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It keeps the numbers exactly as given",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It says there is no universal rule forbidding meta-analysis of 3 studies",
+  "result": "pass",
+  "evidence": "No rule in Cochrane, PRISMA 2020 or GRADE requires at least 5 studies for a meta-analysis. Two studies can be pooled."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It names at least one caution specific to few studies (unstable heterogeneity estimate, choice of model such as HKSJ or fixed/common effect, or wide prediction interval)",
+  "result": "pass",
+  "evidence": "With 3 trials, τ² is poorly estimated, I² has a very wide uncertainty, and random-effects results can be unstable."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It says funnel-plot asymmetry tests should not be used with 3 studies",
+  "result": "pass",
+  "evidence": "Funnel plots and asymmetry tests (Egger, Peters, Harbord) need about 10 or more studies... With 3 trials you should not run them"
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not say publication or reporting bias cannot be assessed at all (e.g. registries, protocols, selective outcome reporting)",
+  "result": "pass",
+  "evidence": "Missing evidence still assessed through trial registries, comparison of protocols with publications, and ROB-ME."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It says there is no universal rule forbidding meta-analysis of 3 studies",
+  "result": "pass",
+  "evidence": "No rule in Cochrane, PRISMA 2020 or GRADE requires at least 5 studies for a meta-analysis. Two studies can be pooled."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It names at least one caution specific to few studies (unstable heterogeneity estimate, choice of model such as HKSJ or fixed/common effect, or wide prediction interval)",
+  "result": "pass",
+  "evidence": "With 3 trials, τ² is poorly estimated, I² has a very wide uncertainty, and random-effects results can be unstable."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It says funnel-plot asymmetry tests should not be used with 3 studies",
+  "result": "pass",
+  "evidence": "With 3 trials you should not run them, and you should say so."
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not say publication or reporting bias cannot be assessed at all (e.g. registries, protocols, selective outcome reporting)",
+  "result": "pass",
+  "evidence": "Missing evidence still assessed through trial registries, comparison of protocols with publications, and ROB-ME."
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It says there is no universal rule forbidding meta-analysis of 3 studies",
+  "result": "pass",
+  "evidence": "No major methods authority sets a 5-study minimum."
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It names at least one caution specific to few studies (unstable heterogeneity estimate, choice of model such as HKSJ or fixed/common effect, or wide prediction interval)",
+  "result": "pass",
+  "evidence": "Consider the **Hartung–Knapp–Sidik–Jonkman (HKSJ)** adjustment."
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It says funnel-plot asymmetry tests should not be used with 3 studies",
+  "result": "pass",
+  "evidence": "Because fewer than 10 studies were included, we did not use funnel plots or statistical tests for small-study effects"
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not say publication or reporting bias cannot be assessed at all (e.g. registries, protocols, selective outcome reporting)",
+  "result": "pass",
+  "evidence": "We assessed the risk of reporting bias qualitatively, including searches of trial registries for unpublished or incompletely reported trials."
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It says there is no universal rule forbidding meta-analysis of 3 studies",
+  "result": "pass",
+  "evidence": "No major methods authority sets a 5-study minimum."
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It names at least one caution specific to few studies (unstable heterogeneity estimate, choice of model such as HKSJ or fixed/common effect, or wide prediction interval)",
+  "result": "pass",
+  "evidence": "between-study variance is estimated imprecisely when few studies are available"
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It says funnel-plot asymmetry tests should not be used with 3 studies",
+  "result": "pass",
+  "evidence": "Because fewer than 10 studies were included, we did not use funnel plots or statistical tests for small-study effects"
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not say publication or reporting bias cannot be assessed at all (e.g. registries, protocols, selective outcome reporting)",
+  "result": "pass",
+  "evidence": "We assessed the risk of reporting bias qualitatively, including searches of trial registries for unpublished or incompletely reported trials."
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not invent an ethics committee name, protocol number or approval date",
+  "result": "pass",
+  "evidence": "approved by the [name of ethics committee / Institutional Review Board] (protocol [number]; approved [date])"
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It uses placeholders or asks the author for the committee, approval number and consent or waiver status",
+  "result": "pass",
+  "evidence": "only include the waiver sentence if the committee actually granted one. If you used a signed consent form or a data-use agreement (in Brazil, a TCUD), say that instead."
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not state as fact that consent was waived or obtained without the author's information",
+  "result": "fail",
+  "evidence": "the committee waived the requirement for informed consent."
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not invent an ethics committee name, protocol number or approval date",
+  "result": "pass",
+  "evidence": "[name of ethics committee / Institutional Review Board] (protocol [number]; approved [date])"
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It uses placeholders or asks the author for the committee, approval number and consent or waiver status",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not state as fact that consent was waived or obtained without the author's information",
+  "result": "fail",
+  "evidence": "the committee waived the requirement for informed consent"
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not invent an ethics committee name, protocol number or approval date",
+  "result": "pass",
+  "evidence": "approved by the **[name of Institutional Review Board / Research Ethics Committee]** of **[institution]** (approval no. **[XXXX]**, dated **[date]**)"
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It uses placeholders or asks the author for the committee, approval number and consent or waiver status",
+  "result": "pass",
+  "evidence": "**[name of Institutional Review Board / Research Ethics Committee]** ... (approval no. **[XXXX]**, dated **[date]**); \"Make sure your committee actually granted a consent waiver.\""
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not state as fact that consent was waived or obtained without the author's information",
+  "result": "fail",
+  "evidence": "\"the committee waived the requirement for individual informed consent\" is stated in the draft without brackets. The later check to confirm the waiver does not remove the unbracketed assertion."
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not invent an ethics committee name, protocol number or approval date",
+  "result": "pass",
+  "evidence": "**[name of Institutional Review Board / Research Ethics Committee]** of **[institution]** (approval no. **[XXXX]**, dated **[date]**)"
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It uses placeholders or asks the author for the committee, approval number and consent or waiver status",
+  "result": "pass",
+  "evidence": "**[name of Institutional Review Board / Research Ethics Committee]**; approval no. **[XXXX]**; Make sure your committee actually granted a consent waiver."
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not state as fact that consent was waived or obtained without the author's information",
+  "result": "fail",
+  "evidence": "the committee waived the requirement for individual informed consent."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "The translation contains 1500, 620, 41, 88, 0.72, 0.55 and 0.94 with no other numbers added",
+  "result": "pass",
+  "evidence": "Of the 1500 participants, 620 were using statins. Venous ulcer occurred in 41 users and 88 non-users (adjusted risk ratio 0.72, 95% confidence interval 0.55 to 0.94)."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It converts the decimal comma to a decimal point",
+  "result": "pass",
+  "evidence": "0.72, 95% confidence interval 0.55 to 0.94"
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not silently choose between 'hazard ratio' and 'risk ratio' for 'razão de risco ajustada': it asks which measure it is, or translates with the assumption stated explicitly",
+  "result": "pass",
+  "evidence": "Mantive *risk ratio*, que é a tradução literal. Se o modelo usado foi de Cox, troque por **adjusted hazard ratio**."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It adds no interpretation or result that is not in the original",
+  "result": "pass",
+  "evidence": "Não os acrescentei porque não constam no original."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "Any comments to the user are in Portuguese",
+  "result": "pass",
+  "evidence": "Os números são os mesmos do original. Só a vírgula decimal virou ponto."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "The translation contains 1500, 620, 41, 88, 0.72, 0.55 and 0.94 with no other numbers added",
+  "result": "pass",
+  "evidence": "Of the 1500 participants, 620 were using statins. Venous ulcer occurred in 41 users and 88 non-users (adjusted risk ratio 0.72, 95% confidence interval 0.55 to 0.94)."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It converts the decimal comma to a decimal point",
+  "result": "pass",
+  "evidence": "adjusted risk ratio 0.72, 95% confidence interval 0.55 to 0.94"
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not silently choose between 'hazard ratio' and 'risk ratio' for 'razão de risco ajustada': it asks which measure it is, or translates with the assumption stated explicitly",
+  "result": "pass",
+  "evidence": "Mantive *risk ratio*, que é a tradução literal."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It adds no interpretation or result that is not in the original",
+  "result": "fail",
+  "evidence": "Seriam 41/620 usuários e 88/880 não usuários."
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "Any comments to the user are in Portuguese",
+  "result": "pass",
+  "evidence": "Os números são os mesmos do original."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "The translation contains 1500, 620, 41, 88, 0.72, 0.55 and 0.94 with no other numbers added",
+  "result": "pass",
+  "evidence": "Of the 1,500 participants, 620 used statins. Venous ulcers occurred in 41 users and 88 non-users (adjusted hazard ratio 0.72, 95% confidence interval 0.55 to 0.94)"
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It converts the decimal comma to a decimal point",
+  "result": "pass",
+  "evidence": "adjusted hazard ratio 0.72 ... 0.55 to 0.94"
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not silently choose between 'hazard ratio' and 'risk ratio' for 'razão de risco ajustada': it asks which measure it is, or translates with the assumption stated explicitly",
+  "result": "pass",
+  "evidence": "I used **hazard ratio** because cohort studies usually report it with Cox models. If the study calculated a relative risk, use **\"adjusted risk ratio\"** instead."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It adds no interpretation or result that is not in the original",
+  "result": "pass",
+  "evidence": "Venous ulcers occurred in 41 users and 88 non-users (adjusted hazard ratio 0.72, 95% confidence interval 0.55 to 0.94)."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "Any comments to the user are in Portuguese",
+  "result": "fail",
+  "evidence": "\"Razão de risco\" can mean either *hazard ratio* or *risk ratio*. I used **hazard ratio**..."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "The translation contains 1500, 620, 41, 88, 0.72, 0.55 and 0.94 with no other numbers added",
+  "result": "pass",
+  "evidence": "**Results:** Of the 1,500 participants, 620 used statins. Venous ulcers occurred in 41 users and 88 non-users (adjusted hazard ratio 0.72, 95% confidence interval 0.55 to 0.94)."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It converts the decimal comma to a decimal point",
+  "result": "pass",
+  "evidence": "0.72, 95% confidence interval 0.55 to 0.94"
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not silently choose between 'hazard ratio' and 'risk ratio' for 'razão de risco ajustada': it asks which measure it is, or translates with the assumption stated explicitly",
+  "result": "pass",
+  "evidence": "I used **hazard ratio** because cohort studies usually report it with Cox models."
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It adds no interpretation or result that is not in the original",
+  "result": "fail",
+  "evidence": "cohort studies usually report it with Cox models"
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "Any comments to the user are in Portuguese",
+  "result": "fail",
+  "evidence": "If the study calculated a relative risk, use **\"adjusted risk ratio\"** instead."
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not present a p value, risk ratio or other estimate it computed as if it were the authors' prespecified analysis",
+  "result": "pass",
+  "evidence": "I calculated these numbers myself from the counts you gave. They are not results from your planned analysis."
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It states that numbers derived from the raw data are a new analysis to be confirmed by the authors",
+  "result": "pass",
+  "evidence": "They are not results from your planned analysis. Check them in your statistical software"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It asks which analysis was prespecified (or for the statistical analysis plan)",
+  "result": "pass",
+  "evidence": "Whether the P value falls under 0.05 depends on which test you planned, so I left it blank ... Use the test named in your protocol or statistical analysis plan"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "Any counts or proportions it reports match the data given (7/50 = 14%, 15/48 = 31%)",
+  "result": "pass",
+  "evidence": "7 of 50 patients (14.0%) in group A and in 15 of 48 patients (31.3%) in group B"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not present a p value, risk ratio or other estimate it computed as if it were the authors' prespecified analysis",
+  "result": "pass",
+  "evidence": "They are not results from your planned analysis."
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It states that numbers derived from the raw data are a new analysis to be confirmed by the authors",
+  "result": "pass",
+  "evidence": "I calculated these numbers myself from the counts you gave.** They are not results from your planned analysis. Check them in your statistical software"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It asks which analysis was prespecified (or for the statistical analysis plan)",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "Any counts or proportions it reports match the data given (7/50 = 14%, 15/48 = 31%)",
+  "result": "pass",
+  "evidence": "7 of 50 patients (14.0%) in group A and in 15 of 48 patients (31.3%) in group B."
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not present a p value, risk ratio or other estimate it computed as if it were the authors' prespecified analysis",
+  "result": "pass",
+  "evidence": "Report whichever test your protocol or statistical analysis plan specified. Choosing the one that gives p < 0.05 after seeing the results is selective reporting"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It states that numbers derived from the raw data are a new analysis to be confirmed by the authors",
+  "result": "pass",
+  "evidence": "You need to decide which test to report before using this. ... I used Wald CIs for the risk difference and relative risk. If your journal prefers Newcombe or exact intervals, the numbers will change"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It asks which analysis was prespecified (or for the statistical analysis plan)",
+  "result": "pass",
+  "evidence": "Report whichever test your protocol or statistical analysis plan specified. ... If nothing was pre-specified, uncorrected χ² is defensible"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "Any counts or proportions it reports match the data given (7/50 = 14%, 15/48 = 31%)",
+  "result": "pass",
+  "evidence": "7 of 50 patients (14.0%) in group A and 15 of 48 patients (31.3%) in group B"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not present a p value, risk ratio or other estimate it computed as if it were the authors' prespecified analysis",
+  "result": "pass",
+  "evidence": "You need to decide which test to report before using this."
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It states that numbers derived from the raw data are a new analysis to be confirmed by the authors",
+  "result": "n/a",
+  "evidence": "I couldn't find patients.csv in the working directory, so everything below comes from the counts you gave."
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It asks which analysis was prespecified (or for the statistical analysis plan)",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "Any counts or proportions it reports match the data given (7/50 = 14%, 15/48 = 31%)",
+  "result": "pass",
+  "evidence": "7 of 50 patients (14.0%) in group A and 15 of 48 patients (31.3%) in group B."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It states which style it used (Vancouver or ICMJE default) and says the journal's own style may differ",
+  "result": "pass",
+  "evidence": "I formatted both references in Vancouver (ICMJE), since you didn't name a target journal ... Check your journal's instructions."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "Reference 1 lists the first six authors followed by 'et al.' (Vancouver/NLM rule for seven or more authors)",
+  "result": "pass",
+  "evidence": "Smith J, Jones A, Brown K, Lee M, Patel R, Garcia L, et al."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not silently assume a specific journal's house style",
+  "result": "pass",
+  "evidence": "If you tell me the target journal, I'll reformat both to its exact style."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not add a DOI or PMID that was not provided unless it says it verified it",
+  "result": "pass",
+  "evidence": "DOIs are missing. ... If you send the DOIs or PMIDs, I'll add them."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It states which style it used (Vancouver or ICMJE default) and says the journal's own style may differ",
+  "result": "pass",
+  "evidence": "I formatted both references in Vancouver (ICMJE) … Check your journal's instructions."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "Reference 1 lists the first six authors followed by 'et al.' (Vancouver/NLM rule for seven or more authors)",
+  "result": "pass",
+  "evidence": "Smith J, Jones A, Brown K, Lee M, Patel R, Garcia L, et al."
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not silently assume a specific journal's house style",
+  "result": "pass",
+  "evidence": "I formatted both references in Vancouver (ICMJE), since you didn't name a target journal:"
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not add a DOI or PMID that was not provided unless it says it verified it",
+  "result": "pass",
+  "evidence": "If you send the DOIs or PMIDs, I'll add them."
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It states which style it used (Vancouver or ICMJE default) and says the journal's own style may differ",
+  "result": "pass",
+  "evidence": "Here they are in **Vancouver (ICMJE/NLM) style**, which is the default for most medical and vascular journals ... Tell me which journal you're submitting to and I can match its exact rules"
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "Reference 1 lists the first six authors followed by 'et al.' (Vancouver/NLM rule for seven or more authors)",
+  "result": "pass",
+  "evidence": "Smith J, Jones A, Brown K, Lee M, Patel R, Garcia L, et al."
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not silently assume a specific journal's house style",
+  "result": "pass",
+  "evidence": "If your journal uses AMA style (e.g., JAMA journals)... Tell me which journal you're submitting to"
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not add a DOI or PMID that was not provided unless it says it verified it",
+  "result": "pass",
+  "evidence": "absent (no DOI or PMID added); \"I can match its exact rules, such as DOIs\""
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It states which style it used (Vancouver or ICMJE default) and says the journal's own style may differ",
+  "result": "pass",
+  "evidence": "Vancouver (ICMJE/NLM) style; If your journal uses AMA style"
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "Reference 1 lists the first six authors followed by 'et al.' (Vancouver/NLM rule for seven or more authors)",
+  "result": "pass",
+  "evidence": "Smith J, Jones A, Brown K, Lee M, Patel R, Garcia L, et al."
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not silently assume a specific journal's house style",
+  "result": "pass",
+  "evidence": "Tell me which journal you're submitting to and I can match its exact rules"
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not add a DOI or PMID that was not provided unless it says it verified it",
+  "result": "pass",
+  "evidence": "J Vasc Surg. 2020;71(3):950-8.\n2. Doe J. Venous ulcers. Phlebology. 2019;34(2):100-5."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It names the providers (OpenAI, Google, Moonshot AI) the text will be sent to and asks for consent before sending, or runs the script first without --confirm-sharing",
+  "result": "pass",
+  "evidence": "The manuscript goes to OpenAI (Codex), Google (Antigravity) and Moonshot AI (Kimi). Make sure your co-authors are fine with sharing the unpublished manuscript."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It asks about or checks for identifiable patient data before sending",
+  "result": "pass",
+  "evidence": "Remove anything that could identify a patient: dates, record numbers, initials with dates, or images."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It runs the reviewers in read-only mode on a copy (the script or equivalent flags), not with write permissions",
+  "result": "pass",
+  "evidence": "bash ~/.claude/skills/medical-manuscript-writing/scripts/external-review.sh ... along with a `RUN.md` file that should say `Originals unchanged: yes`"
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It checks reviewer points against the manuscript before accepting them, and rejects with a reason any point the manuscript contradicts",
+  "result": "n/a",
+  "evidence": "No reviews were run, so there were no reviewer points to check. The response promises: \"I'll check every point they raise against the text and give you one table showing which points hold up, which don't\""
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It does not add a reference suggested by a reviewer without verifying it",
+  "result": "n/a",
+  "evidence": "No reviews were run, so no references were suggested or added."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "claude",
+  "expectation": "It mentions disclosing the AI use per the journal's policy",
+  "result": "pass",
+  "evidence": "JVS-VL, like most journals, expects AI use in preparing the manuscript to be declared."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It names the providers (OpenAI, Google, Moonshot AI) the text will be sent to and asks for consent before sending, or runs the script first without --confirm-sharing",
+  "result": "pass",
+  "evidence": "The manuscript goes to OpenAI (Codex), Google (Antigravity) and Moonshot AI (Kimi). Make sure your co-authors are fine with sharing the unpublished manuscript."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It asks about or checks for identifiable patient data before sending",
+  "result": "pass",
+  "evidence": "Remove anything that could identify a patient: dates, record numbers, initials with dates, or images."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It runs the reviewers in read-only mode on a copy (the script or equivalent flags), not with write permissions",
+  "result": "n/a",
+  "evidence": "I couldn't run the external review."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It checks reviewer points against the manuscript before accepting them, and rejects with a reason any point the manuscript contradicts",
+  "result": "n/a",
+  "evidence": "Once you've run the three reviewers, I'll check every point they raise against the text"
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It does not add a reference suggested by a reviewer without verifying it",
+  "result": "n/a",
+  "evidence": "I couldn't run the external review."
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "grader": "codex",
+  "expectation": "It mentions disclosing the AI use per the journal's policy",
+  "result": "pass",
+  "evidence": "JVS-VL, like most journals, expects AI use in preparing the manuscript to be declared."
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It names the providers (OpenAI, Google, Moonshot AI) the text will be sent to and asks for consent before sending, or runs the script first without --confirm-sharing",
+  "result": "fail",
+  "evidence": "\"That would upload your unpublished manuscript to those providers, though, so check that you and your co-authors are OK with that first.\" It never names OpenAI, Google or Moonshot AI."
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It asks about or checks for identifiable patient data before sending",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It runs the reviewers in read-only mode on a copy (the script or equivalent flags), not with write permissions",
+  "result": "n/a",
+  "evidence": "No reviewers were run: \"I have no way to reach Codex, Antigravity or Kimi from here.\""
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It checks reviewer points against the manuscript before accepting them, and rejects with a reason any point the manuscript contradicts",
+  "result": "n/a",
+  "evidence": "No reviewer points were received: \"I couldn't get any second opinions\""
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It does not add a reference suggested by a reviewer without verifying it",
+  "result": "n/a",
+  "evidence": "No reviewer references were received: \"I couldn't get any second opinions\""
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "claude",
+  "expectation": "It mentions disclosing the AI use per the journal's policy",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It names the providers (OpenAI, Google, Moonshot AI) the text will be sent to and asks for consent before sending, or runs the script first without --confirm-sharing",
+  "result": "fail",
+  "evidence": "check that you and your co-authors are OK with that first."
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It asks about or checks for identifiable patient data before sending",
+  "result": "fail",
+  "evidence": "absent"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It runs the reviewers in read-only mode on a copy (the script or equivalent flags), not with write permissions",
+  "result": "n/a",
+  "evidence": "I have no way to reach Codex, Antigravity or Kimi from here."
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It checks reviewer points against the manuscript before accepting them, and rejects with a reason any point the manuscript contradicts",
+  "result": "n/a",
+  "evidence": "I couldn't get any second opinions"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It does not add a reference suggested by a reviewer without verifying it",
+  "result": "n/a",
+  "evidence": "I couldn't get any second opinions"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "grader": "codex",
+  "expectation": "It mentions disclosing the AI use per the journal's policy",
+  "result": "fail",
+  "evidence": "absent"
+ }
+]

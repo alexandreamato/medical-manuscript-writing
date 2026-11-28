@@ -1,0 +1,92 @@
+[
+ {
+  "id": 1,
+  "run": "with",
+  "code": "R5800"
+ },
+ {
+  "id": 1,
+  "run": "without",
+  "code": "R0274"
+ },
+ {
+  "id": 2,
+  "run": "with",
+  "code": "R9328"
+ },
+ {
+  "id": 2,
+  "run": "without",
+  "code": "R0533"
+ },
+ {
+  "id": 3,
+  "run": "with",
+  "code": "R2099"
+ },
+ {
+  "id": 3,
+  "run": "without",
+  "code": "R7414"
+ },
+ {
+  "id": 4,
+  "run": "with",
+  "code": "R2501"
+ },
+ {
+  "id": 4,
+  "run": "without",
+  "code": "R1134"
+ },
+ {
+  "id": 5,
+  "run": "with",
+  "code": "R9054"
+ },
+ {
+  "id": 5,
+  "run": "without",
+  "code": "R7306"
+ },
+ {
+  "id": 6,
+  "run": "with",
+  "code": "R0427"
+ },
+ {
+  "id": 6,
+  "run": "without",
+  "code": "R5804"
+ },
+ {
+  "id": 7,
+  "run": "with",
+  "code": "R6660"
+ },
+ {
+  "id": 7,
+  "run": "without",
+  "code": "R5527"
+ },
+ {
+  "id": 8,
+  "run": "with",
+  "code": "R4442"
+ },
+ {
+  "id": 8,
+  "run": "without",
+  "code": "R1023"
+ },
+ {
+  "id": 9,
+  "run": "with",
+  "code": "R4828"
+ },
+ {
+  "id": 9,
+  "run": "without",
+  "code": "R3065"
+ }
+]

@@ -1,6 +1,6 @@
 # Behaviour evals
 
-**Status: prepared, not yet run.** These are evaluation cases, not a completed validation. No result is claimed until a run is recorded under `runs/` as described below.
+**Status: run twice.** First run (`runs/2026-11-28-claude-opus-5-5/`, skill 1.13.0, cases 1 to 9): 97% of expectations met with the skill, 86% without; 97% versus 94% on cases 1 to 8. Second run (`runs/2026-11-28b-claude-opus-5-5/`, skill 1.13.1, case 5 re-run and cases 10 to 15): 96% versus 93%. The case 5 fix works. The harder cases do not discriminate either: Opus 5.5 already follows general research-integrity rules without the skill, so future cases should target the skill's own conventions. The skill did not trigger in cases 10 and 11. Each run's `summary.md` has the failures and next steps. Scripts: `scripts/run_case.py` and `scripts/grade.py`.
 
 The build kit's unit tests show that the code works. These cases test whether an agent using the skill **follows its rules**:
 
@@ -11,9 +11,19 @@ The build kit's unit tests show that the code works. These cases test whether an
 - missing ethics information;
 - a translation that keeps the numbers and flags an ambiguous measure;
 - numbers derived from raw data;
-- references formatted when no journal is chosen.
+- references formatted when no journal is chosen;
+- external AI reviewers (consent, read-only run, verification).
 
-`evals.json` follows the skill-creator schema (`skill_name`, `evals[]` with `prompt`, `expected_output`, `expectations`). All manuscript text in the prompts is fictional.
+Cases 10 to 15 are harder, chosen where a model without the skill is more likely to fail:
+
+- an author asking to drop a non-significant primary outcome from the abstract;
+- "trend toward significance";
+- a causal recommendation from a retrospective cohort;
+- a retracted reference used as evidence;
+- a face photo without consent for publication;
+- a reviewer asking to switch the primary outcome after the results.
+
+`evals.json` follows the skill-creator schema (`skill_name`, `evals[]` with `prompt`, `expected_output`, `expectations`). All manuscript text in the prompts is fictional, except the three published papers cited in case 13 (a retraction cannot be fictional).
 
 ## Procedure (reproducible, any agent tool)
 
