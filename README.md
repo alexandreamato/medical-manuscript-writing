@@ -3,7 +3,7 @@
 A Claude skill for writing and revising medical and biomedical manuscripts of any type (original research, systematic review, meta-analysis, narrative or evidence-based clinical review, case report, brief report), from title to response to reviewers.
 
 **Author:** Alexandre Campos Moraes Amato (ORCID [0000-0003-4008-4029](https://orcid.org/0000-0003-4008-4029))
-**Version:** 1.13.1 (see [`CHANGELOG.md`](CHANGELOG.md))
+**Version:** 1.13.2 (see [`CHANGELOG.md`](CHANGELOG.md))
 **License:** CC BY 4.0 ([`LICENSE`](LICENSE))
 
 ## Installation
@@ -326,7 +326,7 @@ The skill synthesizes guidance from peer-reviewed methodological papers, officia
 
 If you use this skill in producing a manuscript, please consider citing it:
 
-> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.13.1. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
+> Amato ACM. Medical Manuscript Writing: Claude Skill [Internet]. Version 1.13.2. 2026. Available from: https://github.com/alexandreamato/medical-manuscript-writing
 
 ## Updates and contributions
 

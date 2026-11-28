@@ -61,7 +61,7 @@
 ### 2.1 Protocol and registration
 <!-- PRISMA 5 -->
 
-The review protocol was registered prospectively in PROSPERO (registration number [CRD420260000000]) on [date], before screening commenced. The protocol is available at [URL].
+The review protocol was registered in PROSPERO (registration number [CRD420260000000]) on [date], [before screening commenced / after <stage>; changes from the protocol are listed in <section>]. The protocol is available at [URL].
 
 ### 2.2 Eligibility criteria
 <!-- PRISMA 6 -->

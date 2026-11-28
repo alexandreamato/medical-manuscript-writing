@@ -67,7 +67,7 @@
 ### 2.2 Trial setting
 <!-- CONSORT 11 -->
 
-The trial was conducted at [N] [centres / sites] in [country/countries] between [start date] and [end date]. <!-- ethics number here too --> The protocol was approved by [IRB/ethics committee name] (protocol number [xxx]) and registered prospectively at [registry] ([ID]) on [date].
+The trial was conducted at [N] [centres / sites] in [country/countries] between [start date] and [end date]. <!-- ethics number here too --> The protocol was approved by [IRB/ethics committee name] (protocol number [xxx]) and registered [prospectively / retrospectively, because <reason>] at [registry] ([ID]) on [date].
 
 ### 2.3 Participants
 <!-- CONSORT 12a, 12b -->
@@ -78,7 +78,7 @@ The trial was conducted at [N] [centres / sites] in [country/countries] between 
 
 **Sites and intervention providers.** [If applicable: eligibility criteria for sites (e.g., minimum annual case volume) and for the individuals delivering the interventions (e.g., surgeons with ≥ N prior procedures).] <!-- CONSORT 12b -->
 
-**Recruitment.** Participants were recruited consecutively from [setting]. Written informed consent was obtained from all participants before any study procedure.
+**Recruitment.** Participants were recruited consecutively from [setting]. [Written informed consent was obtained from all participants before any study procedure / <other procedure approved by the committee, e.g. deferred consent>].
 
 ### 2.4 Interventions
 <!-- CONSORT 13 -->
@@ -135,7 +135,7 @@ A two-sided p < 0.05 was considered statistically significant. [Multiplicity adj
 <!-- CONSORT 2, 3, 5a (open science; data sharing = CONSORT 4, see the Data sharing section) -->
 <!-- See references/ethics-and-integrity.md -->
 
-The study was approved by [IRB / ethics committee] (protocol [number]) and conducted in accordance with the Declaration of Helsinki and Good Clinical Practice. The trial was registered prospectively at [registry] ([ID]) on [date], before the first participant was enrolled. The full protocol and the statistical analysis plan are available at [URL]. The funder had [no role / a specific role: e.g., provided study medication] in the design, conduct, analysis, interpretation, or decision to submit.
+The study was approved by [IRB / ethics committee] (protocol [number]) and conducted in accordance with the Declaration of Helsinki and Good Clinical Practice. The trial was registered [prospectively, before the first participant was enrolled / retrospectively, on <date>, after enrolment began, because <reason>] at [registry] ([ID]) on [date]. The full protocol and the statistical analysis plan are available at [URL]. The funder had [no role / a specific role: e.g., provided study medication] in the design, conduct, analysis, interpretation, or decision to submit.
 
 ### 2.11 Patient and public involvement
 <!-- CONSORT 8 -->

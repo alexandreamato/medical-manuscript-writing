@@ -144,7 +144,7 @@ We have provided a tracked-changes manuscript and a clean version. The completed
 [CONSORT / STROBE / PRISMA / STARD / CARE] checklist is updated and attached.
 
 We confirm that the manuscript is not under consideration elsewhere and that all
-authors have approved the revised version.
+authors have approved the revised version. [Authors confirm both before sending.]
 
 We hope the revised manuscript meets your expectations and look forward to your
 decision.

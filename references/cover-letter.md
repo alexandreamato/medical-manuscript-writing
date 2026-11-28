@@ -57,12 +57,14 @@ follow-up. Your readers, who manage chronic venous disease in outpatient practic
 the audience that can act on this finding, and it extends the discussion opened by
 [recent related article in the journal].
 
-The manuscript has not been published and is not under consideration elsewhere. It has
-not been posted as a preprint. Preliminary results were presented as an abstract at
-[meeting, year]. All authors meet the ICMJE authorship criteria and approved the
-submitted version. The study was approved by [committee] (approval [number]) and all
-participants gave written informed consent. The authors declare no conflicts of
-interest; the study received no specific funding. The manuscript follows the STROBE
+The manuscript has not been published and is not under consideration elsewhere [confirm].
+[It has not been posted as a preprint / A preprint is available at <server, DOI>.]
+[Preliminary results were presented as an abstract at <meeting, year>. / delete]
+All authors meet the ICMJE authorship criteria and approved the submitted version [confirm].
+The study was approved by [committee] (approval [number]) and [all participants gave
+written informed consent / the committee waived the requirement for consent because
+<basis>]. [The authors declare no conflicts of interest / <disclosures>]; [the study
+received no specific funding / funding: <source>]. The manuscript follows the STROBE
 statement, and the completed checklist is uploaded.
 
 Sincerely,
@@ -70,6 +72,8 @@ Sincerely,
 [Name], on behalf of all authors
 [Affiliation, e-mail, ORCID]
 ```
+
+Every bracket is a fact only the authors have, including originality and approval (`[confirm]`); remove the brackets only once they have confirmed (`SKILL.md`, When Information Is Missing). Leave a choice open rather than pick one.
 
 ## 5. Brazilian Journals (Portuguese)
 

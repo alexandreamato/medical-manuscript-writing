@@ -185,9 +185,9 @@ The clinical course is summarized in Figure 1.
 ## 11. Informed consent
 <!-- CARE 13 -->
 
-The patient gave **written informed consent** for publication of this case report and any accompanying images. The signed consent form is available on request.
+[The patient gave **written informed consent** for publication of this case report and any accompanying images. The signed consent form is available on request. / Consent for publication could not be obtained because <reason, e.g. the patient is deceased and next of kin untraceable>; [committee] approved publication without consent, and no identifiable image is included.]
 
-[If consent could not be obtained because the patient is deceased and untraceable, state the basis for proceeding without consent: typically IRB approval to waive.]
+Keep the choice until the authors confirm which is true; never write the first option without a signed form.
 
 ---
 

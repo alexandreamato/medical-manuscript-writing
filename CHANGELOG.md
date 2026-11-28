@@ -2,6 +2,22 @@
 
 All notable changes to the **Medical Manuscript Writing** skill are documented here. Format follows Keep a Changelog (https://keepachangelog.com/) using semantic-style versioning by content scope rather than strict semver.
 
+## [1.13.2] — 2026-11-28
+
+One principle behind both failures of the eval runs, applied across the skill: **a warning goes where the claim is.**
+
+### Changed
+
+- `SKILL.md`, When Information Is Missing: whatever the author must check or supply is marked in the text itself (a bracket, `[CITATION NEEDED]`, `[verify]`); notes explain the mark, never replace it, because an author pastes the text, not the notes. Point-edit notes are also marked in the text.
+- Translation (`non-native-authors.md` §6): an ambiguity is marked in the translation itself (`risk ratio [or hazard ratio? source: "razão de risco"; check]`), not only in a note.
+- Facts only the authors have, which had been written as fact, are now bracketed choices:
+  - cover letter template (preprint, prior presentation, consent or waiver, conflicts, funding; `[confirm]` on originality and approval);
+  - the closing of the response letter;
+  - the consent skeleton in `method.md`;
+  - consent in the case report and RCT templates;
+  - prospective or retrospective registration in the RCT and systematic review templates.
+  The build kit's example manuscript stays filled in: it is labelled fictional, and `validate.py` rejects placeholders.
+
 ## [1.13.1] — 2026-11-28
 
 Responds to the first run of the behaviour evals (`evals/runs/2026-11-28-claude-opus-5-5/`).

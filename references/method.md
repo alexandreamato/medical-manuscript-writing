@@ -192,7 +192,7 @@ Sentence skeletons:
 2. `Patients were excluded if they had [contraindication / competing risk / pregnancy].`
 3. `Participants were recruited consecutively at [N] [centers / clinics] in [country] between [date] and [date].`
 4. `Severity at baseline was assessed with [validated scale]; the median [scale] score was [value] (IQR, [low] to [high]).`
-5. `Written informed consent was obtained from all participants.`
+5. `[Written informed consent was obtained from all participants / The committee waived the requirement for informed consent because <basis>].` Leave the choice to the authors (`ethics-and-integrity.md` §2).
 
 ### Intervention or Exposure
 
