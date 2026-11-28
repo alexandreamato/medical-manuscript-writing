@@ -1,0 +1,15 @@
+{
+  "_comment": "Held-out triggering prompts, written after the description was tuned on triggers.json; not used for tuning.",
+  "prompts": [
+    {"id": "h1", "should_trigger": true, "prompt": "Make this limitation sound less defensive: \"Although our sample was small, we believe our results are robust and generalizable.\""},
+    {"id": "h2", "should_trigger": true, "prompt": "Como escrevo no resumo que o intervalo de confiança cruzou o 1?"},
+    {"id": "h3", "should_trigger": true, "prompt": "Write the figure legend for a Kaplan-Meier curve of amputation-free survival in two groups, 12 months, numbers at risk below."},
+    {"id": "h4", "should_trigger": true, "prompt": "Draft a 250-word conference abstract for our case of May-Thurner syndrome treated with venous stenting."},
+    {"id": "h5", "should_trigger": true, "prompt": "Revise a introdução do meu artigo: está longa demais e só no último parágrafo diz o objetivo."},
+    {"id": "h6", "should_trigger": true, "prompt": "Our meta-analysis has 3 studies and I² = 78%. How should I describe that in the Results?"},
+    {"id": "h7", "should_trigger": true, "prompt": "Check whether my abstract numbers match: abstract says 212 patients, Table 1 says n = 214."},
+    {"id": "n7", "should_trigger": false, "prompt": "Summarize the main points of the CLOTS 3 trial for my residents' morning meeting."},
+    {"id": "n8", "should_trigger": false, "prompt": "Write a WhatsApp message for patients explaining how to wear compression stockings."},
+    {"id": "n9", "should_trigger": false, "prompt": "Make a table of my clinic's monthly revenue from this CSV."}
+  ]
+}

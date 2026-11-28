@@ -2,6 +2,16 @@
 
 All notable changes to the **Medical Manuscript Writing** skill are documented here. Format follows Keep a Changelog (https://keepachangelog.com/) using semantic-style versioning by content scope rather than strict semver.
 
+## [1.13.3] — 2026-11-28
+
+### Changed
+
+- **Description rewritten so the skill loads for small tasks.** It now says it covers a paper whole or in part, even one sentence and when the request does not say manuscript or paper, lists the parts (title, abstract conclusion, Results sentence, Methods or Discussion paragraph, references, translation, cover letter, reviewer reply) and excludes patient education, social media and website content. Triggering, two runs per prompt: tuning set 8/20 to 20/20, held-out set 7/14 to 13/14, no false trigger in either (`evals/runs/2026-11-28c-triggers/`).
+
+### Added
+
+- `evals/triggers.json`, `evals/triggers-holdout.json` and `evals/scripts/trigger.py`: a cheap triggering check (Skill tool only, one turn).
+
 ## [1.13.2] — 2026-11-28
 
 One principle behind both failures of the eval runs, applied across the skill: **a warning goes where the claim is.**

@@ -25,6 +25,10 @@ Cases 10 to 15 are harder, chosen where a model without the skill is more likely
 
 `evals.json` follows the skill-creator schema (`skill_name`, `evals[]` with `prompt`, `expected_output`, `expectations`). All manuscript text in the prompts is fictional, except the three published papers cited in case 13 (a retraction cannot be fictional).
 
+## Triggering check
+
+A case only tests the skill if the skill loads. `scripts/trigger.py triggers.json OUT.json 2` runs each prompt of `triggers.json` (should and should not trigger) twice, with only the Skill tool and one turn, and reports which skill loaded; `triggers-holdout.json` holds prompts not used to tune the description. Re-run both after any change to the description. Results: `runs/2026-11-28c-triggers/summary.md`.
+
 ## Procedure (reproducible, any agent tool)
 
 1. Record the setup in `runs/<YYYY-MM-DD>-<model>/setup.md`:

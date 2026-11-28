@@ -1,0 +1,238 @@
+[
+ {
+  "id": "t1",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t1",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t2",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t2",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t3",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t3",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t4",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t4",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t5",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t5",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t6",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t6",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t7",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t7",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t8",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t8",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t9",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t9",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t10",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "t10",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "n1",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n1",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n2",
+  "should_trigger": false,
+  "skills": [
+   "ig-caption"
+  ],
+  "triggered": false
+ },
+ {
+  "id": "n2",
+  "should_trigger": false,
+  "skills": [
+   "ig-caption"
+  ],
+  "triggered": false
+ },
+ {
+  "id": "n3",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n3",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n4",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n4",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n5",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n5",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n6",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n6",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ }
+]

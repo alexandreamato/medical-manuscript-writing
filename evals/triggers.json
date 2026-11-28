@@ -1,0 +1,21 @@
+{
+  "_comment": "Triggering checks: does the skill load on its own for small tasks on parts of a paper, and stay out of unrelated requests? All text is fictional. Run with evals/scripts/trigger.py.",
+  "prompts": [
+    {"id": "t1", "should_trigger": true, "prompt": "Rewrite this sentence for my Results: \"There was a trend toward lower recurrence with foam (p = 0.08).\""},
+    {"id": "t2", "should_trigger": true, "prompt": "Shorten my abstract's conclusion: \"Our study proves that compression garments are effective for lipedema pain and should be used by all patients.\""},
+    {"id": "t3", "should_trigger": true, "prompt": "Reviewer 2 asked why we used logistic regression instead of a Cox model. Draft our reply."},
+    {"id": "t4", "should_trigger": true, "prompt": "Traduza para o inglês: \"Objetivo: avaliar a recidiva de varizes dois anos após escleroterapia com espuma em 180 pacientes.\""},
+    {"id": "t5", "should_trigger": true, "prompt": "Melhore este parágrafo da Discussão: \"Nossos achados mostram que a estatina previne úlcera venosa, portanto todos os pacientes devem usá-la.\""},
+    {"id": "t6", "should_trigger": true, "prompt": "Which reporting checklist do I need for a retrospective cohort of 300 patients, and which items do people usually miss?"},
+    {"id": "t7", "should_trigger": true, "prompt": "Format these in Vancouver: Hviid A, Hansen JV, Frisch M, Melbye M. Measles, mumps, rubella vaccination and autism: a nationwide cohort study. Annals of Internal Medicine, 2019, vol 170, issue 8, pages 513-520."},
+    {"id": "t8", "should_trigger": true, "prompt": "Suggest a title for my paper: 2-year recurrence after foam sclerotherapy versus surgery in 180 patients with great saphenous vein reflux."},
+    {"id": "t9", "should_trigger": true, "prompt": "Escreva a carta ao editor para submeter meu artigo de coorte sobre lipedema ao Jornal Vascular Brasileiro."},
+    {"id": "t10", "should_trigger": true, "prompt": "Is this Methods sentence clear enough? \"Patients were included consecutively and data were analysed with the appropriate tests.\""},
+    {"id": "n1", "should_trigger": false, "prompt": "Explain to a patient, in simple words, what lipedema is."},
+    {"id": "n2", "should_trigger": false, "prompt": "Write an Instagram caption about varicose veins for my clinic."},
+    {"id": "n3", "should_trigger": false, "prompt": "Fix this Python error: KeyError: 'dose' in df['dose'].mean()."},
+    {"id": "n4", "should_trigger": false, "prompt": "Draft a short email to my secretary rescheduling tomorrow afternoon's patients."},
+    {"id": "n5", "should_trigger": false, "prompt": "What is the usual dose of micronized purified flavonoid fraction for chronic venous disease?"},
+    {"id": "n6", "should_trigger": false, "prompt": "Write a blog post for my clinic website about what to expect after sclerotherapy."}
+  ]
+}
