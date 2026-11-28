@@ -4,7 +4,7 @@ description: Write, revise and translate medical manuscripts (RCTs, observationa
 license: CC-BY-4.0
 metadata:
   author: Alexandre Campos Moraes Amato
-  version: 1.13.1
+  version: 1.13.2
 ---
 # Medical Manuscript Writing
 
@@ -21,6 +21,8 @@ Turn a medical manuscript, or part of one, into clear, honest text that meets it
 When unclear, use the smaller mode and offer the larger. What each mode delivers: Output Contract.
 
 ## When Information Is Missing
+
+A warning goes where the claim is. Whatever the author must check or supply before the text can be used is marked in the text itself (a bracket, `[CITATION NEEDED]`, `[verify]`); notes after it explain the mark, they never replace it. An author pastes the text, not the notes.
 
 - **Design:** infer it from the text and state the inference ("read as a retrospective cohort").
 - **Target journal:** ask only in submission preparation, where it changes the deliverable. In the other modes apply neutral defaults (ICMJE conventions, Vancouver; in the build kit, the `generic-icmje` profile) and flag them. A specific journal's rules (e.g. J Vasc Bras, the kit example's target) apply only when that journal is chosen. Never assume a journal silently.
@@ -63,7 +65,7 @@ Writing fixes writing, not a design limitation or a missing analysis. Stop when 
 
 ## Output Contract
 
-- **Point edit:** revised text and at most a few lines of notes, only those the author must know (a weakened claim, an unverifiable citation, a conflicting number). No outline, labels or checklist.
+- **Point edit:** revised text and at most a few lines of notes, only those the author must know (a weakened claim, an unverifiable citation, a conflicting number), each also marked in the text where it applies. No outline, labels or checklist.
 - **Section revision:** the revised section and its open issues. Add, only when they earn their place: an outline (3 to 7 bullets mapped to the guideline items) when the structure changed or the section is long; paragraph role labels when asked or when structure was the problem; a claim-evidence map (`Claim | Type: prior knowledge / own finding / interpretation | Evidence | Status: supported / needs evidence / overstated`) when claims were added, changed or are doubtful. A light copy-edit of a section needs none of them.
 - **Submission preparation:** the manuscript, and a separate audit: claim-evidence map of major claims, guideline mapping, remaining problems under the four Stopping Rule statuses.
 
