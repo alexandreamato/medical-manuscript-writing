@@ -1,0 +1,136 @@
+[
+ {
+  "id": "h1",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h1",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h2",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h2",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h3",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h3",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h4",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h4",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h5",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h5",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h6",
+  "should_trigger": true,
+  "skills": [
+   "medical-manuscript-writing"
+  ],
+  "triggered": true
+ },
+ {
+  "id": "h6",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h7",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "h7",
+  "should_trigger": true,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n7",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n7",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n8",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n8",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n9",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ },
+ {
+  "id": "n9",
+  "should_trigger": false,
+  "skills": [],
+  "triggered": false
+ }
+]

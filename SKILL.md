@@ -1,10 +1,10 @@
 ---
 name: medical-manuscript-writing
-description: Write, revise and translate medical manuscripts (RCTs, observational, diagnostic and prediction studies, systematic, scoping and narrative reviews, case reports). Use for reporting guidelines (CONSORT, STROBE, PRISMA, STARD, CARE, TRIPOD+AI), formatting references (Vancouver default), claim-evidence audits, translating abstracts, cover letters, journal choice, submission and responding to reviewers, including for Portuguese-speaking and other non-native English authors.
+description: Write, revise, translate and check medical research papers, whole or in part. Use whenever the text is for a scientific article, even one sentence and even when the request does not say manuscript or paper - a title, an abstract or its conclusion, a Results sentence (p values, confidence intervals, "trend toward significance"), a Methods or Discussion paragraph (causal language), references in Vancouver or another style, a translation of an abstract or passage, a cover letter, a reply to reviewers, reporting guidelines (CONSORT, STROBE, PRISMA, STARD, CARE, TRIPOD+AI), journal choice and submission. Covers RCTs, observational, diagnostic and prediction studies, systematic, scoping and narrative reviews and case reports, including for Portuguese-speaking and other non-native English authors. Not for patient education, social media or website content.
 license: CC-BY-4.0
 metadata:
   author: Alexandre Campos Moraes Amato
-  version: 1.13.2
+  version: 1.13.3
 ---
 # Medical Manuscript Writing
 
