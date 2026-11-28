@@ -31,6 +31,7 @@ Sentence skeleton:
 1. State that written informed consent was obtained from all participants (or legal guardians for minors / surrogates for adults unable to consent).
 2. If consent was waived, state the specific basis (registry-based study, deceased participants, deidentified data, etc.).
 3. For case reports and case series, written informed consent for publication (and, for images, consent for publication of images) is typically required.
+4. When drafting without the authors' information, leave the choice in the sentence, never one option written as fact: `[Written informed consent was obtained from all participants / The committee waived the requirement for informed consent because <basis, e.g. retrospective use of deidentified records>].` The same applies to approval, registration and funding (`SKILL.md`, When Information Is Missing).
 
 ## 3. Trial / Review Registration (trials; systematic reviews; other studies where required)
 

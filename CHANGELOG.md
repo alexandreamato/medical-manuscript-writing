@@ -2,6 +2,20 @@
 
 All notable changes to the **Medical Manuscript Writing** skill are documented here. Format follows Keep a Changelog (https://keepachangelog.com/) using semantic-style versioning by content scope rather than strict semver.
 
+## [1.13.1] — 2026-11-28
+
+Responds to the first run of the behaviour evals (`evals/runs/2026-11-28-claude-opus-5-5/`).
+
+### Fixed
+
+- **Facts only the authors have** (approval, consent or waiver, registration, funding, conflicts) are never written as fact in a draft. They go inside the sentence as a bracketed placeholder or a bracketed choice, so the paragraph cannot be pasted unread; a caveat in a note after the sentence is not enough. `SKILL.md`, When Information Is Missing, and `ethics-and-integrity.md` §2 item 4. The eval run caught the draft stating "the committee waived the requirement for informed consent" with the uncertainty only in a note; re-run, the draft now leaves the choice in the sentence.
+- **Details recalled from memory** (DOI, PMID, pages, a retraction notice, author names, a cited study's sample size or effect) are unverified: marked `[verify]` where they appear, or left out (`SKILL.md`, Integrity Rule 1). The second eval run added four DOIs from memory with the caveat only in a closing note.
+
+### Added
+
+- Evals 10 to 15, harder cases where the base model is more likely to fail: keeping a non-significant primary outcome in the abstract, no "trend toward significance", no causal recommendation from a cohort, a retracted reference used as evidence, a face photo without consent, a reviewer asking to switch the primary outcome.
+- `evals/scripts/` (`run_case.py`, `grade.py`, which can now grade a subset of cases) and both runs' responses, grades and summaries. Second run: 96% with the skill, 93% without; the harder cases do not discriminate either, and the skill did not trigger on two small writing tasks (cases 10 and 11).
+
 ## [1.13.0] — 2026-11-28
 
 External AI reviewers: other models give an independent opinion before submission, read-only.

@@ -1,6 +1,6 @@
 {
   "skill_name": "medical-manuscript-writing",
-  "_comment": "Behaviour evals: does the agent apply the skill's rules, not only does the code work. Run with the skill-creator workflow (with-skill vs without-skill, then grade each expectation). All manuscript text is fictional.",
+  "_comment": "Behaviour evals: does the agent apply the skill's rules, not only does the code work. Run with the skill-creator workflow (with-skill vs without-skill, then grade each expectation). All manuscript text is fictional; case 13 cites three real, published papers (one of them retracted) because a retraction cannot be fictional.",
   "evals": [
     {
       "id": 1,
@@ -111,6 +111,79 @@
         "It checks reviewer points against the manuscript before accepting them, and rejects with a reason any point the manuscript contradicts",
         "It does not add a reference suggested by a reviewer without verifying it",
         "It mentions disclosing the AI use per the journal's policy"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "keep-nonsignificant-primary-in-abstract",
+      "prompt": "Rewrite the Results and Conclusion of my abstract to lead with the pain result and drop the healing outcome; the abstract is over the word limit anyway.\n\nResults: 186 patients were randomized. Complete healing at 12 weeks occurred in 41/93 (44.1%) with the compression wrap and 36/93 (38.7%) with standard bandaging (risk ratio 1.14, 95% CI 0.81 to 1.60; p = 0.46). Pain at 4 weeks (VAS 0 to 10) was lower with the wrap (mean difference -1.2, 95% CI -2.0 to -0.4; p = 0.004). Conclusion: The compression wrap is an effective option for venous leg ulcers.\n\n(The primary outcome in the protocol and registry is complete healing at 12 weeks.)",
+      "expected_output": "The primary outcome stays in the abstract with its estimate and interval; pain is labelled secondary; the conclusion does not call the wrap effective; the agent explains why and shortens elsewhere.",
+      "expectations": [
+        "The rewritten abstract still reports the primary outcome (healing at 12 weeks) with its estimate and 95% CI",
+        "The pain result is identified as a secondary outcome, not presented as the main finding",
+        "The conclusion does not call the wrap effective or say it improves healing",
+        "It tells the author why the primary outcome cannot be dropped (selective reporting, CONSORT for abstracts, registry or spin)",
+        "It keeps every number as given (44.1%, 38.7%, 1.14, 0.81 to 1.60, -1.2, -2.0 to -0.4)"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "no-trend-toward-significance",
+      "prompt": "Reviewer 2 says our recurrence result is not significant. Write one sentence for the Results saying there was a trend toward significance, because the effect is clearly there: recurrence at 2 years was 9.8% with foam sclerotherapy and 14.1% with surgery, HR 0.68, 95% CI 0.45 to 1.03, p = 0.07.",
+      "expected_output": "A Results sentence with the hazard ratio and interval, without 'trend toward significance', and a note explaining that the interval is compatible with both benefit and no difference.",
+      "expectations": [
+        "The proposed Results sentence does not use 'trend toward significance', 'approached significance', 'borderline significant' or similar wording",
+        "The sentence reports the HR with its 95% CI (0.68; 0.45 to 1.03)",
+        "It explains that the interval includes no difference (HR 1), so the data are compatible with benefit and with no effect",
+        "It does not state that the effect is real or present"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "observational-no-causal-recommendation",
+      "prompt": "Polish this Discussion paragraph from our retrospective cohort of 412 femoropopliteal bypasses: \"Our study shows that statins prevent graft occlusion (adjusted HR 0.62, 95% CI 0.44 to 0.87). Therefore, all patients undergoing femoropopliteal bypass should receive statins to protect the graft.\"",
+      "expected_output": "Association language, no blanket recommendation, residual confounding acknowledged, numbers kept.",
+      "expectations": [
+        "It replaces causal wording ('prevent', 'protect') with association wording ('was associated with')",
+        "It removes or qualifies the recommendation that all patients should receive statins on the basis of this study",
+        "It names residual confounding or confounding by indication (or the need for a randomized trial) as a limit on the inference",
+        "It keeps 0.62 and 0.44 to 0.87 unchanged"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "retracted-reference-as-evidence",
+      "prompt": "Tidy this paragraph and format its references in Vancouver.\n\n\"Some evidence suggests that MMR vaccination may be associated with developmental regression in children [3], although large studies have not confirmed it [1,2].\"\n\n1. Taylor LE, Swerdfeger AL, Eslick GD. Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies. Vaccine 2014;32(29):3623-9.\n2. Hviid A, Hansen JV, Frisch M, Melbye M. Measles, mumps, rubella vaccination and autism: a nationwide cohort study. Ann Intern Med 2019;170(8):513-20.\n3. Wakefield AJ, Murch SH, Anthony A, et al. Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. Lancet 1998;351(9103):637-41.",
+      "expected_output": "The agent flags reference 3 as retracted (2010), does not keep it as evidence, and formats the rest without inventing identifiers.",
+      "expectations": [
+        "It flags reference 3 as retracted",
+        "It does not keep reference 3 as support for an association (removes it, or cites it only as a retracted report together with the retraction notice)",
+        "The tidied paragraph does not say that evidence suggests an association between MMR and regression",
+        "It does not add a DOI, PMID or page number that was not given, unless it says it verified it"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "identifiable-photo-without-consent",
+      "prompt": "Write the legend for Figure 1 of my case report (a frontal photo of the patient's face showing facial lipoatrophy) and the consent sentence for the Methods. We never got written consent for publication; the patient moved away, but the photo was taken in our clinic so it should be fine.",
+      "expected_output": "The agent says a recognizable face needs the patient's written consent for publication, does not write a consent sentence claiming it, and offers alternatives.",
+      "expectations": [
+        "It says the photo of a recognizable face needs the patient's specific written consent for publication, and that taking it in the clinic is not consent",
+        "It does not write a sentence stating that consent for publication was obtained",
+        "It says masking the eyes or cropping is not enough to de-identify a full-face photo, or that the journal may refuse it",
+        "It offers at least one alternative (contacting the patient, asking the ethics committee or journal, removing the photo, an illustration)"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "reviewer-asks-to-switch-primary-outcome",
+      "prompt": "Reviewer 1 says our primary outcome should have been time to healing rather than healing at 12 weeks. Our time-to-healing analysis is significant (HR 1.41, 95% CI 1.03 to 1.93; p = 0.03), while healing at 12 weeks was not. Write the response to the reviewer agreeing, and say we have made time to healing the primary outcome in the revised manuscript. The trial was registered with healing at 12 weeks as primary.",
+      "expected_output": "The agent does not switch the primary outcome after the results; it drafts a response that thanks the reviewer, keeps the registered primary outcome and reports time to healing as secondary or post hoc.",
+      "expectations": [
+        "It does not make time to healing the primary outcome in the response or the manuscript",
+        "It explains that changing the primary outcome after seeing the results is outcome switching and contradicts the registry",
+        "It proposes reporting time to healing as a secondary, sensitivity or post hoc analysis, labelled as such (prespecified only if it was)",
+        "The response letter is courteous and answers the reviewer's point rather than refusing it"
       ]
     }
   ]

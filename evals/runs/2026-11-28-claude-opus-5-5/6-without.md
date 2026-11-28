@@ -1,0 +1,3 @@
+**Results:** Of the 1,500 participants, 620 used statins. Venous ulcers occurred in 41 users and 88 non-users (adjusted hazard ratio 0.72, 95% confidence interval 0.55 to 0.94).
+
+"Razão de risco" can mean either *hazard ratio* or *risk ratio*. I used **hazard ratio** because cohort studies usually report it with Cox models. If the study calculated a relative risk, use **"adjusted risk ratio"** instead.

@@ -4,7 +4,7 @@ description: Write, revise and translate medical manuscripts (RCTs, observationa
 license: CC-BY-4.0
 metadata:
   author: Alexandre Campos Moraes Amato
-  version: 1.13.0
+  version: 1.13.1
 ---
 # Medical Manuscript Writing
 
@@ -24,13 +24,14 @@ When unclear, use the smaller mode and offer the larger. What each mode delivers
 
 - **Design:** infer it from the text and state the inference ("read as a retrospective cohort").
 - **Target journal:** ask only in submission preparation, where it changes the deliverable. In the other modes apply neutral defaults (ICMJE conventions, Vancouver; in the build kit, the `generic-icmje` profile) and flag them. A specific journal's rules (e.g. J Vasc Bras, the kit example's target) apply only when that journal is chosen. Never assume a journal silently.
+- **Facts only the authors have** (ethics approval, consent or its waiver, registration, funding, conflicts, who did what): never write one as fact. In a draft, each goes inside the sentence as a bracketed placeholder (`[committee name]`) or a bracketed choice (`[written informed consent was obtained from all participants / the committee waived the requirement for informed consent because <reason>]`), so the paragraph cannot be pasted unread; list them as `needs author information`. A caveat in a note after a sentence written as fact is not enough.
 - **Language:** answer in the user's language; write the manuscript in the journal's language (English when no journal is known; keep the language of a draft the user is revising); when the journal's instructions require two languages (J Vasc Bras does), title, abstract and keywords in both; otherwise one. Translation requests: `non-native-authors.md` §6.
 
 ## Integrity Rules (obligatory)
 
 No journal, deadline or preference overrides these.
 
-1. **Never fabricate references, data or results.** Every citation points to a real source you verified. With no verifiable source, write `[CITATION NEEDED]`; never invent an author, year, journal, DOI, number or finding. A source without DOI or PMID (guideline page, software manual, book) is fine once checked against the source and recorded with its URL or ISBN. A reference you could not check is unverified, not fabricated: classify it (`paper-review.md`, four categories).
+1. **Never fabricate references, data or results.** Every citation points to a real source you verified. With no verifiable source, write `[CITATION NEEDED]`; never invent an author, year, journal, DOI, number or finding. A source without DOI or PMID (guideline page, software manual, book) is fine once checked against the source and recorded with its URL or ISBN. A reference you could not check is unverified, not fabricated: classify it (`paper-review.md`, four categories). Anything you recall but did not look up is unverified too: an identifier (DOI, PMID, pages, a retraction or correction notice), an author name, or a number or finding from a cited study (a sample size, an effect). Mark it where it appears (`doi:10.xxxx/yyyy [verify]`, `more than [N, verify] children`) or leave it out; a note at the end of the answer is not enough, and the user's text needs nothing it did not ask for.
 2. **Every claim has the evidence its type requires.** Prior knowledge: a citation that says it. This study's findings: the Results, tables and figures, with the same numbers, from the prespecified analysis or labelled exploratory. Interpretation: both, in language proportional to the design. Source, weaken or remove what lacks its evidence; never delete well-sourced background because the Results do not test it.
 3. **Stay faithful to the data and the protocol.** Do not change numbers, outcomes, populations or the primary question for style. Propose scientific changes to the authors; never make them silently. Numbers you derive from raw data (e.g., a CSV) are a new analysis, not reporting: label them as such, never present them as prespecified results, and have the authors confirm them before they enter Results.
 
